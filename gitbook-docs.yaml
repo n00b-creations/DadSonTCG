@@ -15,7 +15,7 @@ site:
           path: home
           default: true
           content:
-            directory: ./home
+            directory: ./gitbook/home
     - type: section
       key: section-2
       title: Documentation
@@ -28,7 +28,7 @@ site:
           path: documentation
           default: true
           content:
-            directory: ./documentation
+            directory: ./gitbook/documentation
     - type: section
       key: section-3
       title: API Reference
@@ -41,7 +41,7 @@ site:
           path: api-reference
           default: true
           content:
-            directory: ./api-reference
+            directory: ./gitbook/api-reference
     - type: section
       key: section-4
       title: Changelog
@@ -54,7 +54,7 @@ site:
           path: changelog
           default: true
           content:
-            directory: ./changelog
+            directory: ./gitbook/changelog
     - type: section
       key: section-5
       title: Help Center
@@ -67,4 +67,4 @@ site:
           path: help-center
           default: true
           content:
-            directory: ./help-center
+            directory: ./gitbook/help-center

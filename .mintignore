@@ -5,3 +5,7 @@
 # Draft content
 drafts/
 *.draft.mdx
+
+# GitBook site source (published separately by GitBook; converted pages live at the repo root)
+gitbook/
+gitbook-docs.yaml

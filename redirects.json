@@ -1,0 +1,11 @@
+[
+  { "source": "/home", "destination": "/" },
+  { "source": "/quickstart", "destination": "/documentation/getting-started/quickstart" },
+  { "source": "/documentation/core-concepts/core-concepts", "destination": "/documentation/core-concepts" },
+  { "source": "/documentation/guides/guides", "destination": "/documentation/guides" },
+  { "source": "/documentation/reference/reference", "destination": "/documentation/reference" },
+  { "source": "/changelog/2026/product-update", "destination": "/changelog" },
+  { "source": "/changelog/2026/product-update-1", "destination": "/changelog" },
+  { "source": "/changelog/2025/product-update", "destination": "/changelog" },
+  { "source": "/changelog/2025/product-update-1", "destination": "/changelog" }
+]

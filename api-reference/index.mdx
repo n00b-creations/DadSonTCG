@@ -1,0 +1,69 @@
+---
+title: "API reference"
+description: "Endpoints, parameters, and example requests."
+icon: "terminal"
+---
+
+The API is a JSON HTTP API. All requests use `https://api.example.com` as the base URL.
+
+## Authentication
+
+Every request must include your API key as a bearer token:
+
+```bash
+Authorization: Bearer YOUR_API_KEY
+```
+
+Generate a key in your account settings, then keep it out of source control. See [Managing API keys](/help-center/admin/managing-api-keys) for creating and rotating keys.
+
+## Send a message
+
+<Badge color="green">POST</Badge> `/messages`
+
+Sends a message to the platform. The request is queued and processed asynchronously.
+
+### Body parameters
+
+| Parameter | Type | Required | Description |
+| --- | --- | --- | --- |
+| `message` | string | Yes | The message to send. |
+
+### Example request
+
+```bash
+curl -X POST https://api.example.com/messages \
+  -H "Authorization: Bearer ******" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "message": "Hello, world!"
+  }'
+```
+
+### Example response
+
+```json title="response.json"
+{
+  "id": "msg_1234567890",
+  "message": "Hello, world!",
+  "status": "queued",
+  "createdAt": "2026-01-01T12:00:00Z"
+}
+```
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `id` | string | Identifier for the message. |
+| `message` | string | The message that was sent. |
+| `status` | string | Processing status. `queued` means the message has been accepted but not yet processed. |
+| `createdAt` | string | ISO 8601 timestamp for when the message was accepted. |
+
+## Errors
+
+| Status | Meaning | Fix |
+| --- | --- | --- |
+| `400 Bad Request` | The request body is invalid. | Send valid JSON that includes the `message` field, with `Content-Type: application/json`. |
+| `401 Unauthorized` | The API key is missing or invalid. | Check that the key is present, valid, and sent as a `Bearer` token. |
+
+## Rate limits
+
+Requests are rate limited per API key. See [API rate limits and quotas](/help-center/integrations/api-rate-limits-and-quotas) for the current limits.

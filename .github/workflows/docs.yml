@@ -1,0 +1,23 @@
+name: Docs
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Mintlify CLI
+        run: npm install -g mint@4.3.137
+      - name: Validate content
+        run: mint validate
+      - name: Check links
+        run: mint broken-links
+      - name: Check accessibility
+        run: mint a11y

@@ -1,54 +1,125 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "Dad & Son TCG Docs",
+  "description": "Documentation, API reference, and help for the platform.",
   "colors": {
-    "primary": "#16A34A",
+    "primary": "#15803D",
     "light": "#07C983",
     "dark": "#15803D"
   },
-  "favicon": "/favicon.svg",
   "navigation": {
-    "pages": [
+    "tabs": [
       {
-        "group": "Getting Started",
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "index"
+            ]
+          },
+          {
+            "group": "Documentation",
+            "root": "documentation/index",
+            "pages": [
+              {
+                "group": "Getting started",
+                "pages": [
+                  "documentation/getting-started/getting-started",
+                  "documentation/getting-started/quickstart",
+                  "documentation/getting-started/your-first-project"
+                ]
+              },
+              {
+                "group": "Core concepts",
+                "pages": [
+                  "documentation/core-concepts/index",
+                  "documentation/core-concepts/workspaces-and-projects",
+                  "documentation/core-concepts/permissions"
+                ]
+              },
+              {
+                "group": "Guides",
+                "pages": [
+                  "documentation/guides/index",
+                  "documentation/guides/custom-domains",
+                  "documentation/guides/automations"
+                ]
+              },
+              {
+                "group": "Reference",
+                "pages": [
+                  "documentation/reference/index",
+                  "documentation/reference/configuration",
+                  "documentation/reference/glossary"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Help Center",
+        "groups": [
+          {
+            "group": "Help Center",
+            "root": "help-center/index",
+            "pages": [
+              {
+                "group": "Getting started",
+                "pages": [
+                  "help-center/getting-started/getting-started-checklist",
+                  "help-center/getting-started/whats-the-difference-between-a-workspace-and-a-project",
+                  "help-center/getting-started/setting-up-a-custom-domain"
+                ]
+              },
+              {
+                "group": "Plans and billing",
+                "pages": [
+                  "help-center/plans-billing/how-do-i-change-my-plan",
+                  "help-center/plans-billing/billing-faq"
+                ]
+              },
+              {
+                "group": "Admin",
+                "pages": [
+                  "help-center/admin/inviting-team-members-to-your-workspace",
+                  "help-center/admin/sso-configuration-guide",
+                  "help-center/admin/managing-api-keys"
+                ]
+              },
+              {
+                "group": "Integrations",
+                "pages": [
+                  "help-center/integrations/connecting-a-third-party-app",
+                  "help-center/integrations/why-isnt-my-integration-syncing",
+                  "help-center/integrations/api-rate-limits-and-quotas"
+                ]
+              },
+              {
+                "group": "Community",
+                "pages": [
+                  "help-center/community/contributing-to-the-platform"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API reference",
         "pages": [
-          "index",
-          "quickstart"
+          "api-reference/index"
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "pages": [
+          "changelog/index"
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
-    }
+    ]
   },
   "contextual": {
     "options": [
@@ -62,11 +133,7 @@
       "vscode"
     ]
   },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+  "redirects": {
+    "$ref": "./redirects.json"
   }
 }
